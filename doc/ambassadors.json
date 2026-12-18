@@ -1,6 +1,7 @@
 [
   {
     "id": "abdulsalam-bande",
+    "cohort_year": 2025,
     "name": "Abdulsalam Bande",
     "pronouns": "He/him",
     "location": "Istanbul, Turkey",
@@ -13,6 +14,7 @@
   },  
   {
     "id": "aditya-mehra",
+    "cohort_year": 2026,
     "name": "Aditya Mehra",
     "pronouns": "He/him",
     "ambassador_region": "North America",
@@ -27,6 +29,7 @@
   }, 
   {
     "id": "akhil-varanasi",
+    "cohort_year": 2025,
     "name": "Akhil Varanasi",
     "pronouns": "He/him",
     "location": "Bengaluru, India",
@@ -39,6 +42,7 @@
   },
   {
     "id": "alejandro-nunez-arroyo",
+    "cohort_year": 2025,
     "name": "Alejandro Núñez Arroyo",
     "pronouns": "He/Him",
     "location": "Campinas, Brazil",
@@ -51,6 +55,7 @@
   },
   {
     "id": "ankita-guha",
+    "cohort_year": 2025,
     "name": "Ankita Guha",
     "pronouns": "She/her",
     "location": "Auburn Hills, Michigan",
@@ -63,6 +68,7 @@
   },
   {
     "id": "arun-bhandari",
+    "cohort_year": 2025,
     "name": "Arun Bhandari",
     "pronouns": "He/him",
     "location": "Kathmandu, Nepal",
@@ -75,6 +81,7 @@
   },
   {
     "id": "chandra-mohan-negi",
+    "cohort_year": 2025,
     "name": "Chandra Mohan Negi",
     "pronouns": "He/Him",
     "location": "Bengaluru, India",
@@ -87,6 +94,7 @@
   },
   {
     "id": "dr-eyup-cinar",
+    "cohort_year": 2025,
     "name": "Dr. Eyup Cinar",
     "pronouns": "He/him",
     "location": "Eskisehir, Turkey",
@@ -99,6 +107,7 @@
   },
   {
     "id": "fedor-shabashev",
+    "cohort_year": 2025,
     "name": "Fedor Shabashev",
     "pronouns": "He/him",
     "location": "London, United Kingdom",
@@ -111,6 +120,7 @@
   },
   {
     "id": "giorgio-armani-magno",
+    "cohort_year": 2025,
     "name": "Giorgio Armani Magno",
     "pronouns": "He/Him",
     "location": "Pasay City, Philippines",
@@ -123,6 +133,7 @@
   },
   {
     "id": "jiho-kim",
+    "cohort_year": 2025,
     "name": "Jiho Kim",
     "pronouns": "She/Her",
     "location": "Seoul, South Korea",
@@ -135,6 +146,7 @@
   },
   {
     "id": "junghwan-park",
+    "cohort_year": 2025,
     "name": "Junghwan Park",
     "pronouns": "He/him",
     "location": "SeongNam-Si, Korea",
@@ -147,6 +159,7 @@
   },
   {
     "id": "luis-fernando-solis-navarro",
+    "cohort_year": 2025,
     "name": "Luis Fernando Solis Navarro",
     "pronouns": "He/Him",
     "location": "Montreal, Canada",
@@ -159,6 +172,7 @@
   },
   {
     "id": "marimuthu-kalimuthu",
+    "cohort_year": 2025,
     "name": "Marimuthu Kalimuthu",
     "pronouns": "He/him",
     "location": "Stuttgart, Germany",
@@ -171,6 +185,7 @@
   },
   {
     "id": "masahiro-hiramori",
+    "cohort_year": 2025,
     "name": "Masahiro Hiramori",
     "pronouns": "He/him",
     "location": "Kanagawa, Japan",
@@ -183,6 +198,7 @@
   },
   {
     "id": "menan-velayuthan",
+    "cohort_year": 2025,
     "name": "Menan Velayuthan",
     "pronouns": "He/him",
     "location": "Colombo, Sri Lanka",
@@ -195,6 +211,7 @@
   },
   {
     "id": "naeem-khoshnevis",
+    "cohort_year": 2025,
     "name": "Naeem Khoshnevis",
     "pronouns": "He/him",
     "location": "Cambridge, Massachusetts, United States",
@@ -207,6 +224,7 @@
   },
   {
     "id": "orestis-antonis-makris",
+    "cohort_year": 2025,
     "name": "Orestis Antonis Makris",
     "pronouns": "He/Him",
     "location": "Patras, Greece / Athens, Greece",
@@ -219,6 +237,7 @@
   },
   {
     "id": "pacifique-kwaba-mugisho",
+    "cohort_year": 2025,
     "name": "Pacifique Kwaba Mugisho",
     "pronouns": "He/him",
     "location": "Kampala, Uganda",
@@ -231,6 +250,7 @@
   },
   {
     "id": "rodrigo-bernal",
+    "cohort_year": 2025,
     "name": "Rodrigo Bernal",
     "pronouns": "He/him",
     "location": "Guadalajara, Mexico",
@@ -243,6 +263,7 @@
   },
   {
     "id": "sahdev-zala",
+    "cohort_year": 2025,
     "name": "Sahdev Zala",
     "pronouns": "He/him",
     "location": "Raleigh, NC, United States",
@@ -255,6 +276,7 @@
   },
   {
     "id": "sonny-mupfuni",
+    "cohort_year": 2025,
     "name": "Sonny Mupfuni",
     "pronouns": "He/Him",
     "location": "France",
@@ -267,6 +289,7 @@
   },
   {
     "id": "steve-watt",
+    "cohort_year": 2025,
     "name": "Steve Watt",
     "pronouns": "He/him",
     "location": "Austin,United States",
@@ -279,6 +302,7 @@
   },
   {
     "id": "ugama-benedicta-kelechi",
+    "cohort_year": 2025,
     "name": "Ugama Benedicta Kelechi",
     "pronouns": "She/Her",
     "location": "Ebonyi, Nigeria",
@@ -291,6 +315,7 @@
   },
   {
     "id": "usamah-zaheer",
+    "cohort_year": 2025,
     "name": "Usamah Zaheer",
     "pronouns": "He/Him",
     "location": "Cambridge, England",
@@ -303,6 +328,7 @@
   },
   {
     "id": "vincent-tran",
+    "cohort_year": 2025,
     "name": "Vincent Tran",
     "pronouns": "He/Him",
     "location": "Ho Chi Minh city, Vietnam",
@@ -315,6 +341,7 @@
   },
   {
     "id": "yoshitomo-matsubara",
+    "cohort_year": 2025,
     "name": "Yoshitomo Matsubara",
     "pronouns": "He/Him",
     "location": "Irvine, CA",
@@ -327,6 +354,7 @@
   },
   {
     "id": "zaynul-abedin-miah",
+    "cohort_year": 2025,
     "name": "Zaynul Abedin Miah",
     "pronouns": "He/Him",
     "location": "Dhaka, Bangladesh",
@@ -339,6 +367,7 @@
   },
   {
     "id": "zhiqing-xiao",
+    "cohort_year": 2025,
     "name": "Zhiqing Xiao",
     "pronouns": "He/Him",
     "location": "Shenzhen, China",
@@ -351,6 +380,7 @@
   },
   {
     "id": "zesheng-zong",
+    "cohort_year": 2025,
     "name": "Zesheng Zong",
     "pronouns": "He/Him",
     "location": "ShenZhen, China",
@@ -363,6 +393,7 @@
   },
   {
     "id": "paul-dowling",
+    "cohort_year": 2025,
     "name": "Paul Dowling",
     "pronouns": "He/Him",
     "location": "London, United Kingdom",
@@ -375,6 +406,7 @@
   },
   {
     "id": "talib-sayyed",
+    "cohort_year": 2025,
     "name": "Talib Sayyed",
     "pronouns": "He/Him",
     "location": "Pune/Mumbai, India",
@@ -387,6 +419,7 @@
   },
   {
     "id": "adesina-lekan-samuel",
+    "cohort_year": 2026,
     "name": "Adesina Lekan Samuel",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -400,6 +433,7 @@
   },
   {
     "id": "soumana-dama",
+    "cohort_year": 2026,
     "name": "Soumana Dama",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -413,6 +447,7 @@
   },
   {
     "id": "johnny-kozman",
+    "cohort_year": 2026,
     "name": "Johnny Kozman",
     "pronouns": "",
     "ambassador_region": "Middle East",
@@ -426,6 +461,7 @@
   },
   {
     "id": "ali-tavallaie",
+    "cohort_year": 2026,
     "name": "Ali Tavallaie",
     "pronouns": "",
     "ambassador_region": "Middle East",
@@ -439,6 +475,7 @@
   },
   {
     "id": "costin-alexandru-deonise",
+    "cohort_year": 2026,
     "name": "Costin-Alexandru Deonise",
     "pronouns": "",
     "ambassador_region": "Europe",
@@ -452,6 +489,7 @@
   },
   {
     "id": "ronnie-atuhaire",
+    "cohort_year": 2026,
     "name": "Ronnie Atuhaire",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -465,6 +503,7 @@
   },
   {
     "id": "alpha-romer-coma",
+    "cohort_year": 2026,
     "name": "Alpha Romer Coma",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -478,6 +517,7 @@
   },
   {
     "id": "farah-abdou",
+    "cohort_year": 2026,
     "name": "Farah Abdou",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -491,6 +531,7 @@
   },
   {
     "id": "abraham-imani",
+    "cohort_year": 2026,
     "name": "Abraham Imani",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -504,6 +545,7 @@
   },
   {
     "id": "amr-osama-abdellatif",
+    "cohort_year": 2026,
     "name": "Amr Osama Abdellatif",
     "pronouns": "",
     "ambassador_region": "Middle East",
@@ -517,6 +559,7 @@
   },
   {
     "id": "simanga-comfort-mchunu",
+    "cohort_year": 2026,
     "name": "Simanga Comfort Mchunu",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -530,6 +573,7 @@
   },
   {
     "id": "tsai-li-ming",
+    "cohort_year": 2026,
     "name": "Tsai Li Ming",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -543,6 +587,7 @@
   },
   {
     "id": "mu-xiaohui",
+    "cohort_year": 2026,
     "name": "Mu Xiaohui",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -556,6 +601,7 @@
   },
   {
     "id": "wang-zhipeng",
+    "cohort_year": 2026,
     "name": "Wang Zhipeng",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -569,6 +615,7 @@
   },
   {
     "id": "mark-gatere",
+    "cohort_year": 2026,
     "name": "Mark Gatere",
     "pronouns": "",
     "ambassador_region": "Africa",
@@ -582,6 +629,7 @@
   },
   {
     "id": "ozge-cinko",
+    "cohort_year": 2026,
     "name": "Özge Çinko",
     "pronouns": "",
     "ambassador_region": "Middle East",
@@ -595,6 +643,7 @@
   },
   {
     "id": "sumantro-mukherjee",
+    "cohort_year": 2026,
     "name": "Sumantro Mukherjee",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -608,6 +657,7 @@
   },
   {
     "id": "ricardo-noriega",
+    "cohort_year": 2026,
     "name": "Ricardo Noriega",
     "pronouns": "",
     "ambassador_region": "Europe",
@@ -621,6 +671,7 @@
   },
   {
     "id": "matthew-cossins",
+    "cohort_year": 2026,
     "name": "Matthew Cossins",
     "pronouns": "",
     "ambassador_region": "Europe",
@@ -634,6 +685,7 @@
   },
   {
     "id": "parichay-das",
+    "cohort_year": 2026,
     "name": "Parichay Das",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -647,6 +699,7 @@
   },
   {
     "id": "ali-gowani",
+    "cohort_year": 2026,
     "name": "Ali Gowani",
     "pronouns": "",
     "ambassador_region": "North America",
@@ -660,6 +713,7 @@
   },
   {
     "id": "sudhir-dharanendraiah",
+    "cohort_year": 2026,
     "name": "Sudhir Dharanendraiah",
     "pronouns": "",
     "ambassador_region": "Asia",
@@ -673,6 +727,7 @@
   },
   {
     "id": "samaresh-kumar-singh",
+    "cohort_year": 2026,
     "name": "Samaresh Kumar Singh",
     "pronouns": "",
     "ambassador_region": "North America",
