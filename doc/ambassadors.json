@@ -721,7 +721,7 @@
     "country": "India",
     "city": null,
     "avatar": "https://raw.githubusercontent.com/pytorch-fdn/ambassador-program/main/ambassador/ambassador-photos/Sudhir%20Dharanendraiah.jpeg",
-    "github": "",
+    "github": "https://github.com/sdharane",
     "linkedin": "https://www.linkedin.com/in/sudhir-dharanendraiah-80a0867",
     "bio": "Sudhir Dharanendraiah is a Senior Manager of ML Engineering at Red Hat, leading global engineering across PyTorch Core, torch.compile, and distributed AI systems. A 25-year tech leader and in his current role, he built and leads Red Hat's PyTorch organization, driving contributions across ecosystem while expanding open-source AI communities worldwide."
   },
